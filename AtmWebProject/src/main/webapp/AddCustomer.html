@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>New Customer</title>
+<link rel="stylesheet" href="AddCustomerCss.css">
+</head>
+<body>
+<center><h1><span>Create New Account</span></h1></center>
+<center>
+<form action=SetNewUser>
+<input type="password" pattern="[0-9]{3}" title="Must Be 3 Digits" placeholder="Enter Employee Id " name="id" required>
+<br>
+<input type="text" pattern="[A-z]{3,}" placeholder="Enter Account Holder Name" name="name" required>
+<br>
+<input type="text" pattern="[0-9]{3,}" placeholder="Enter Account Balance" name="balance" required>
+<br>
+<input type="text" pattern="[0-9]{10}" title="Must Contain 10 Digits" placeholder="Enter Mobile Number" name="mobileNumber" required>
+<br>
+<input type="password" pattern="[0-9]{4}" title="Must Contain 4 Digits" placeholder="Enter Account Pin" name="pin" required>
+<br>
+<input id="a" type="submit">
+<br>
+</form>
+</center>
+
+</body>
+</html>

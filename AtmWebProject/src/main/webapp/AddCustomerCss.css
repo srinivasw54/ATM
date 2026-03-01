@@ -1,0 +1,76 @@
+@charset "UTF-8";
+body{
+		background-image:radial-gradient(red ,green ,green);
+}
+input{
+	font-family:castellar;
+	padding:10px;
+	margin-top:10px;
+	
+	height:40px;
+	width:450px;
+	border-radius:10px 20px 10px 20px;
+    border-width: 5px;
+    padding: 10px;
+    font-size: 20px;
+    text-align: center;
+    border-left: 0px;
+    outline: 0px;
+    color:black;
+    
+		background-color:lightblue;
+}
+input:hover{
+	font-family:algerian;
+	padding:10px;
+	margin-top:10px;
+	height:40px;
+	width:500px;
+	border-radius:10px 20px 10px 20px;
+    border-width: 5px;
+    padding: 10px;
+    font-size: 25px;
+    text-align: center;
+    border-left: 0px;
+    outline: 0px;
+    background-color:white;
+        
+	background-image:conic-gradient(violet,red 30deg,blue); 
+}
+#a{
+		height:70px;
+		width:120px;		
+		padding:10px;
+		font-family:algerian;		
+		background-image:radial-gradient(red ,blue ,green);
+}
+#a:hover{
+		height:70px;
+		width:150px;		
+		padding:10px;
+		font-family:algerian;
+		border-radius:20px 0px 20px 0px;
+			
+		background-image:radial-gradient(red ,pink ,green);
+	
+}
+span{ 
+		margin-top:20px;
+		font-family:algerian;
+		text-shadow:0px 5px 2px black;
+		color:yellow;
+		padding:10px;
+		
+		border-radius: 50px 50px 50px 50px;						
+		background-image:radial-gradient(blue ,red ,blue);	
+}
+span:hover{ 
+		margin-top:40px;
+		font-family:algerian;
+		text-shadow:0px 5px 2px red;
+		color:black;
+		padding:10px;
+		
+		border-radius: 50px 50px 50px 50px;						
+		background-image:radial-gradient(blue ,pink ,blue);	
+}

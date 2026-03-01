@@ -1,0 +1,122 @@
+body{
+		background-image:url("a.jpg");
+		background-size:1400px 1400px; 
+	/* 	background-image:radial-gradient(circle,black,tomato,violet);  */ 
+		
+}
+div{
+	width:650px;
+	height:80px;
+	border-radius:40px 0px 40px 0px;
+	/* background-color:rgb(128, 0, 128)128, 0, 128); */
+	background-image:radial-gradient(circle,rgb(0, 0, 64),rgb(128, 0, 128) ,rgb(255, 255, 0));
+	
+}
+input{
+		background-image:radial-gradient(circle,tomato,lime);
+		font-family:cursive;
+		color:black;
+		font-size:20px;
+		padding:10px;
+		margin-top:10px;
+		width:150px;	
+		border-radius:10px 20px 10px 20px;
+		background-color:blue;
+		text-shadow:2px 2px 2px gold;
+}
+input:hover{
+		/* background-image:radial-gradient(circle,tomato,lime); */
+		font-family:algerian;
+		background-color:red;
+		color:blue;
+		text-shadow:1px 2px 5px black;			
+	padding:10px;
+	margin-top:10px;
+	width:200px;	
+	border-radius:20px 10px 20px 10px;
+	background-color:blue;
+}
+#indetails:hover,#inadd:hover{
+		width:200px;
+}
+#a{
+	padding-left:20px;
+	float:left;
+}
+#b{
+	float:right;
+	padding-right:20px;
+
+}
+#c{
+	float:left;
+	padding-left:20px;
+
+}
+#d{
+	float:right;
+	padding-right:20px;
+
+}
+#e{
+	float:left;
+	padding-left:20px;
+
+}
+#f{
+	float:right;
+	padding-right:20px;
+}
+#h1{ 
+		font-family:algerian;
+		text-shadow:1px 2px 4px red;
+		color:black;
+		border-radius: 10px 50px 10px 50px;						
+	/* 	background-image:radial-gradient(blue ,gold ,blue);	 */
+}
+#h1:hover{ 
+		font-family:castellar;
+		color:red;
+		border-radius: 25px 0px 25px 0px;
+		text-shadow:1px 2px 4px red;
+		background-image:radial-gradient(blue ,gold ,blue);	
+}
+#h2{ 
+
+		font-family:algerian;
+		color:black;
+		text-shadow:2px 2px 5px yellow;
+}
+#h2:hover{  
+		font-family:castellar;	
+}
+#x:hover,#y:hover{
+
+		/* background-image:radial-gradient(circle,tomato,lime); */
+		font-family:algerian;
+		background-color:red;
+		color:blue;
+		text-shadow:1px 2px 5px black;			
+	padding:10px;
+	margin-top:10px;
+	width:200px;	
+	border-radius:20px 10px 20px 10px;
+	background-color:blue;
+}
+#x,#y{
+	width:170px;
+	
+}
+#inwithdraw{
+	margin-left:20px;
+}
+#indetails{
+		width:170px;
+}
+#inadd{
+		width:170px;
+	
+}
+marquee{
+	color:red;
+}
